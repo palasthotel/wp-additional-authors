@@ -22,8 +22,6 @@
     },
     "devDependencies": {
         "@cyclonedx/webpack-plugin": "5.3.3",
-        "@types/wordpress__block-editor": "^15.0.9",
-        "@types/wordpress__blocks": "^15.17.0",
         "@wordpress/block-editor": "^20.1.0",
         "@wordpress/blocks": "^17.0.0",
         "@wordpress/components": "^45.0.0",
